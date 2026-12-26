@@ -1,0 +1,40 @@
+{
+  "_how": "Places that hold chess on the same day every week, shown under a country in the chess calendar. cc = ISO country code (TH, VN, ...). Every place needs a source page that states its day and time; check it before adding, and remove places that stop. clock = an in-game clock with the same time control (3+2, 5+0, 10+0). map = words for a Google Maps search.",
+  "updated": "2026-12-25",
+  "places": [
+    {
+      "id": "bcc-fri",
+      "cc": "TH",
+      "name": { "th": "Bangkok Chess Club", "en": "Bangkok Chess Club" },
+      "city": { "th": "กรุงเทพฯ · สุขุมวิท", "en": "Bangkok · Sukhumvit" },
+      "when": { "th": "ทุกวันศุกร์ 19:00", "en": "Fridays 19:00" },
+      "where": { "th": "The Royal Oak ชั้น 2 สุขุมวิท ซอย 33/1", "en": "The Royal Oak, 2nd floor, Sukhumvit Soi 33/1" },
+      "note": { "th": "คนเริ่มมาราว 19:00 แข่งกันราว 20:00 · รับทุกระดับ ตั้งแต่มือใหม่ถึงระดับมาสเตอร์ · ชมรมเก่าแก่ เจ้าภาพ Bangkok Chess Open ช่วงสงกรานต์", "en": "Players arrive from 19:00, the evening tournament starts about 20:00 · all standards, beginners to masters · long-running club that hosts the Bangkok Chess Open over Songkran" },
+      "map": "The Royal Oak Sukhumvit 33/1 Bangkok",
+      "src": "https://bangkokchess.com/about-us/"
+    },
+    {
+      "id": "rooky-wed",
+      "cc": "TH",
+      "name": { "th": "Wednesday Chess Night · The Rooky", "en": "Wednesday Chess Night · The Rooky" },
+      "city": { "th": "กรุงเทพฯ · สาทร", "en": "Bangkok · Sathorn" },
+      "when": { "th": "ทุกวันพุธ 18:30–22:00", "en": "Wednesdays 18:30–22:00" },
+      "where": { "th": "Glowfish สาทรธานี ชั้น 2 (BTS ช่องนนทรี ทางออก 2)", "en": "Glowfish Sathorn Thani, 2nd floor (BTS Chong Nonsi, exit 2)" },
+      "note": { "th": "เล่นฟรี มือใหม่และทุกระดับ · จอดรถฟรี 2 ชั่วโมงเมื่อประทับตรา", "en": "Free play, beginners and all levels · 2 hours' free parking with a stamp" },
+      "map": "Glowfish Sathorn Thani Bangkok",
+      "src": "https://thailandchess.com/chess-bangkok"
+    },
+    {
+      "id": "redknight-sat",
+      "cc": "TH",
+      "name": { "th": "Saturday Blitz · Red Knight Chess Cafe", "en": "Saturday Blitz · Red Knight Chess Cafe" },
+      "city": { "th": "กรุงเทพฯ", "en": "Bangkok" },
+      "when": { "th": "ทุกวันเสาร์ 19:00–22:00", "en": "Saturdays 19:00–22:00" },
+      "where": { "th": "Red Knight Chess Cafe ใน Bambini Villa", "en": "Red Knight Chess Cafe at Bambini Villa" },
+      "note": { "th": "บลิตซ์ 3 นาที +2 วินาที สวิส 7 รอบ ไม่นับเรตติ้ง ราว 20:00–21:30 · เข้าฟรี (สั่งอาหาร/เครื่องดื่มได้) · ลงชื่อหน้าร้าน 19:00–19:45 รับ 26 คนแรก · ผู้ใหญ่ ทุกระดับที่รู้กติกา · งด 26 ธ.ค. และ 2 ม.ค. กลับมา 9 ม.ค. 2027 · เด็กมีรอบ Fun Blitz Arena เสาร์ 17:30–18:30", "en": "Blitz 3 min +2 s, 7-round Swiss, not rated, about 20:00–21:30 · free (food and drinks welcome) · sign up at the desk 19:00–19:45, first 26 players · adults of any level who know the rules · off on 26 Dec and 2 Jan, back on 9 Jan 2027 · children have Fun Blitz Arena on Saturdays 17:30–18:30" },
+      "map": "Red Knight Chess Cafe Bambini Villa Bangkok",
+      "clock": "3+2",
+      "src": "https://redknightchess.com/saturday-casual-chess-evenings/"
+    }
+  ]
+}

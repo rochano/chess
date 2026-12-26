@@ -1,0 +1,882 @@
+{
+  "_how": "World chess events shown in the game (menu > World chess calendar). Edit freely: start/end are YYYY-MM-DD; leave them out and fill 'when' (+ 'sort' YYYY-MM-DD for ordering) when dates are not announced yet. Each text field is {th, en}. 'stars' = 1-3 by prize fund (3: US$1M or more, 2: US$100k-1M, 1: less or none; leave out while the prize is not announced). 'clock' links to an in-game clock (3+2, 5+0, 10+0). 'result' is filled once an event ends. 'bar' = [{r, th, en}]: rating levels of the event, used to show how far the signed-in player is (only add levels you can stand behind; mark guesses 'approx.'). 'goals' = [{r, n, need?, th, en}]: chance over n games against rating r of scoring 'need' points (no need = at least one win); 'ko' = knockout matches to win after that; 'win': true = shown as the chance of winning. Check dates on fide.com before adding. Local events: the flag sets the country the calendar's country picker files them under (🌍/🌏 = no country); weekly places to play are in places.json.",
+  "updated": "2026-12-25",
+  "events": [
+    {
+      "id": "wrb2026",
+      "stars": 3,
+      "goals": [
+        {
+          "r": 2550,
+          "n": 13,
+          "need": 10,
+          "th": "แชมป์แรพิด",
+          "en": "Rapid title",
+          "win": true
+        },
+        {
+          "r": 2550,
+          "n": 19,
+          "need": 13,
+          "th": "แชมป์บลิตซ์",
+          "en": "Blitz title",
+          "win": true,
+          "ko": 2
+        },
+        {
+          "r": 2400,
+          "n": 11,
+          "need": 8.5,
+          "th": "แชมป์แรพิดหญิง",
+          "en": "Women's rapid title",
+          "win": true
+        },
+        {
+          "r": 2550,
+          "n": 13,
+          "th": "ชนะสักกระดาน (แรพิด 13 รอบ)",
+          "en": "Win one game (13 rapid rounds)"
+        },
+        {
+          "r": 2550,
+          "n": 19,
+          "th": "เข้ารอบรองฯ บลิตซ์ (ราว 13 จาก 19)",
+          "en": "Blitz semifinals (about 13 of 19)",
+          "need": 13
+        }
+      ],
+      "bar": [
+        {
+          "r": 2550,
+          "th": "เกณฑ์รุ่นทั่วไป",
+          "en": "Open entry"
+        },
+        {
+          "r": 2250,
+          "th": "เกณฑ์รุ่นหญิง",
+          "en": "Women's entry"
+        }
+      ],
+      "flag": "🇹🇷",
+      "name": {
+        "th": "ชิงแชมป์โลกหมากรุกเร็ว & บลิตซ์ 2026",
+        "en": "FIDE World Rapid & Blitz Championships 2026"
+      },
+      "short": {
+        "th": "แรพิด & บลิตซ์ชิงแชมป์โลก",
+        "en": "World Rapid & Blitz"
+      },
+      "place": {
+        "th": "อิสตันบูล ตุรกี",
+        "en": "Istanbul, Türkiye"
+      },
+      "start": "2026-12-26",
+      "end": "2026-12-30",
+      "format": [
+        {
+          "th": "แรพิด 26–28 ธ.ค. · 15 นาที +10 วินาที · ชาย 13 รอบ หญิง 11 รอบ (สวิส)",
+          "en": "Rapid 26–28 Dec · 15 min +10 s · Open 13 rounds, Women 11 (Swiss)"
+        },
+        {
+          "th": "บลิตซ์ 29–30 ธ.ค. · 3 นาที +2 วินาที · ชาย 19 รอบ หญิง 15 รอบ แล้ว 4 อันดับแรกเข้ารอบรองฯ และชิงชนะเลิศ",
+          "en": "Blitz 29–30 Dec · 3 min +2 s · Open 19 rounds, Women 15, then top 4 play semifinals and a final"
+        }
+      ],
+      "prize": {
+        "th": "รวม 1.05 ล้านยูโร (4 รายการ ชาย/หญิง แรพิด/บลิตซ์)",
+        "en": "€1.05 million across the four titles"
+      },
+      "players": {
+        "th": "แชมป์เก่า: คาร์ลเซน (แรพิด+บลิตซ์), โกเรียชคินา (แรพิดหญิง), อัสเซาบาเยวา (บลิตซ์หญิง) · ไม่ลงแข่ง: ซินดารอฟ, กุเกช, นากามูระ",
+        "en": "Holders: Carlsen (rapid + blitz), Goryachkina (women's rapid), Assaubayeva (women's blitz) · Not playing: Sindarov, Gukesh, Nakamura"
+      },
+      "clock": "3+2",
+      "src": "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
+    },
+    {
+      "id": "tata2027",
+      "goals": [
+        {
+          "r": 2700,
+          "n": 13,
+          "need": 8.5,
+          "th": "แชมป์ Masters",
+          "en": "Masters title",
+          "win": true
+        },
+        {
+          "r": 2700,
+          "n": 13,
+          "th": "ชนะสักกระดาน (13 รอบ)",
+          "en": "Win one game (13 rounds)"
+        }
+      ],
+      "bar": [
+        {
+          "r": 2700,
+          "th": "ระดับรุ่น Masters โดยประมาณ",
+          "en": "Masters field, approx."
+        }
+      ],
+      "flag": "🇳🇱",
+      "name": {
+        "th": "ทาทาสตีล เชส 2027",
+        "en": "Tata Steel Chess 2027"
+      },
+      "short": {
+        "th": "ทาทาสตีล เชส",
+        "en": "Tata Steel Chess"
+      },
+      "place": {
+        "th": "ไวก์อานซี เนเธอร์แลนด์",
+        "en": "Wijk aan Zee, Netherlands"
+      },
+      "start": "2027-01-15",
+      "end": "2027-01-31",
+      "format": [
+        {
+          "th": "รุ่น Masters 14 คน พบกันหมด หมากรุกเวลายาว · รุ่น Challengers 14 คน",
+          "en": "Masters: 14 players, round robin, classical · Challengers: 14 players"
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "players": {
+        "th": "ซินดารอฟ (แชมป์โลกคนใหม่), อับดุสซัตโตรอฟ (แชมป์ปีก่อน), คายเมอร์, ฟีรูซยา, กีรี, นีมันน์",
+        "en": "Sindarov (new world champion), Abdusattorov (last year's winner), Keymer, Firouzja, Giri, Niemann"
+      },
+      "src": "https://en.chessbase.com/post/tata-steel-chess-2027-announcement"
+    },
+    {
+      "id": "gs2027",
+      "stars": 2,
+      "flag": "🇮🇲",
+      "name": {
+        "th": "FIDE Grand Swiss 2027",
+        "en": "FIDE Grand Swiss 2027"
+      },
+      "short": {
+        "th": "Grand Swiss",
+        "en": "Grand Swiss"
+      },
+      "place": {
+        "th": "เกาะแมน",
+        "en": "Isle of Man"
+      },
+      "start": "2027-05-10",
+      "end": "2027-05-25",
+      "format": [
+        {
+          "th": "สวิส รุ่นทั่วไป + รุ่นหญิง รวม 170 คน",
+          "en": "Swiss, Open + Women's sections, 170 players in all"
+        },
+        {
+          "th": "แต่ละรุ่นมี 2 ที่นั่งไป Candidates 2028",
+          "en": "Two places in the 2028 Candidates in each section"
+        }
+      ],
+      "prize": {
+        "th": "900,000 ดอลลาร์ (สถิติสูงสุดของรายการ)",
+        "en": "$900,000 (a record for the event)"
+      },
+      "src": "https://www.fide.com/fide-grand-swiss-2027-on-isle-of-man-announced/",
+      "goals": [
+        {
+          "r": 2650,
+          "n": 11,
+          "need": 8,
+          "th": "แชมป์ (ประมาณจาก 11 รอบ)",
+          "en": "Title (assuming 11 rounds)",
+          "win": true
+        }
+      ]
+    },
+    {
+      "id": "wwch2027",
+      "bar": [
+        {
+          "r": 2500,
+          "th": "ระดับคู่ชิงโดยประมาณ",
+          "en": "Finalists, approx."
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "flag": "🌏",
+      "name": {
+        "th": "ชิงแชมป์โลกหญิง: จวี่ เหวินจวิ้น vs ไวศาลี",
+        "en": "Women's World Championship: Ju Wenjun vs Vaishali"
+      },
+      "short": {
+        "th": "ชิงแชมป์โลกหญิง",
+        "en": "Women's World Championship"
+      },
+      "place": {
+        "th": "ยังไม่ประกาศ",
+        "en": "To be announced"
+      },
+      "when": {
+        "th": "2027 · ยังไม่ประกาศวัน",
+        "en": "2027 · dates not announced"
+      },
+      "sort": "2027-06-30",
+      "format": [
+        {
+          "th": "แมตช์ตัวต่อตัว แชมป์เก่า จวี่ เหวินจวิ้น (จีน) พบ ไวศาลี (อินเดีย) ผู้ชนะ Women's Candidates 2026",
+          "en": "Match: holder Ju Wenjun (China) against Vaishali (India), winner of the 2026 Women's Candidates"
+        }
+      ],
+      "src": "https://worldchess.com/news/vaishali-womens-world-chess-championship-2027-delay",
+      "goals": [
+        {
+          "r": 2500,
+          "n": 12,
+          "need": 6.5,
+          "th": "แชมป์โลกหญิง (ประมาณจาก 12 เกม)",
+          "en": "Women's world title (assuming 12 games)",
+          "win": true
+        }
+      ]
+    },
+    {
+      "id": "wc2027",
+      "stars": 3,
+      "flag": "🌍",
+      "name": {
+        "th": "FIDE World Cup 2027 (ชาย + หญิง)",
+        "en": "FIDE World Cup 2027 (Open + Women's)"
+      },
+      "short": {
+        "th": "World Cup",
+        "en": "World Cup"
+      },
+      "place": {
+        "th": "ยังไม่ประกาศ",
+        "en": "To be announced"
+      },
+      "when": {
+        "th": "2027 · ยังไม่ประกาศวัน (แข่ง 19 วัน)",
+        "en": "2027 · dates not announced (19 days)"
+      },
+      "sort": "2027-09-30",
+      "format": [
+        {
+          "th": "รูปแบบใหม่: ช่วงแรกสวิส 9 รอบ เวลา 45 นาที +30 วินาที แล้ว 16 คนเข้ารอบน็อกเอาต์",
+          "en": "New format: a 9-round Swiss at 45 min +30 s, then 16 players go to a knockout"
+        },
+        {
+          "th": "ชาย 224 คน · หญิง 128 คน",
+          "en": "Open 224 players · Women's 128"
+        }
+      ],
+      "prize": {
+        "th": "รวม 3.3 ล้านดอลลาร์ (สองรายการ) ทุกคนที่ลงแข่งได้เงินรางวัล",
+        "en": "$3.3 million for both events; every player gets prize money"
+      },
+      "src": "https://www.fide.com/fide-council-approves-new-format-for-2027-world-cup-and-womens-world-cup/",
+      "goals": [
+        {
+          "r": 2550,
+          "n": 9,
+          "need": 6.5,
+          "th": "แชมป์ (สวิส 9 รอบ + น็อกเอาต์)",
+          "en": "Title (9-round Swiss + knockout)",
+          "win": true,
+          "ko": 4
+        }
+      ]
+    },
+    {
+      "id": "fs2027",
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "flag": "🇩🇪",
+      "name": {
+        "th": "ชิงแชมป์โลก Freestyle Chess 2027 (ชาย + หญิงครั้งแรก)",
+        "en": "FIDE Freestyle Chess World Championships 2027 (Open + first Women's)"
+      },
+      "short": {
+        "th": "Freestyle ชิงแชมป์โลก",
+        "en": "Freestyle World Championship"
+      },
+      "place": {
+        "th": "ไวเซนเฮาส์ เยอรมนี",
+        "en": "Weissenhaus, Germany"
+      },
+      "when": {
+        "th": "พ.ย.–ธ.ค. 2027 (ยังไม่ยืนยันวัน)",
+        "en": "Nov–Dec 2027 (dates to be confirmed)"
+      },
+      "sort": "2027-11-15",
+      "format": [
+        {
+          "th": "หมากแถวหลังสุ่มตำแหน่งก่อนเริ่ม (Chess960)",
+          "en": "Back-rank pieces shuffled before each game (Chess960)"
+        }
+      ],
+      "players": {
+        "th": "แชมป์ 2026: คาร์ลเซน",
+        "en": "2026 champion: Carlsen"
+      },
+      "src": "https://www.fide.com/freestyle-chess-targets-november-december-2027-for-open-and-womens-world-championships/",
+      "goals": [
+        {
+          "r": 2700,
+          "n": 14,
+          "need": 9,
+          "th": "แชมป์ (ประมาณจาก 14 เกม)",
+          "en": "Title (assuming 14 games)",
+          "win": true
+        }
+      ]
+    },
+    {
+      "id": "wch2026",
+      "stars": 3,
+      "goals": [
+        {
+          "r": 2750,
+          "n": 14,
+          "need": 7.5,
+          "th": "แชมป์โลก",
+          "en": "World title",
+          "win": true
+        },
+        {
+          "r": 2750,
+          "n": 14,
+          "th": "ชนะสักกระดาน (14 เกม)",
+          "en": "Win one game (14 games)"
+        }
+      ],
+      "bar": [
+        {
+          "r": 2750,
+          "th": "ระดับคู่ชิงโดยประมาณ",
+          "en": "Finalists, approx."
+        }
+      ],
+      "flag": "🇨🇭",
+      "name": {
+        "th": "ชิงแชมป์โลก 2026: กุเกช vs ซินดารอฟ",
+        "en": "World Championship 2026: Gukesh vs Sindarov"
+      },
+      "short": {
+        "th": "ชิงแชมป์โลก",
+        "en": "World Championship"
+      },
+      "place": {
+        "th": "เจนีวา สวิตเซอร์แลนด์",
+        "en": "Geneva, Switzerland"
+      },
+      "start": "2026-11-24",
+      "end": "2026-12-10",
+      "format": [
+        {
+          "th": "แมตช์เวลายาวสูงสุด 14 เกม ใครถึง 7½ แต้มก่อนชนะ",
+          "en": "Up to 14 classical games, first to 7½ points wins"
+        }
+      ],
+      "prize": {
+        "th": "2.5 ล้านดอลลาร์ (ชนะเกมละ 200,000) · ซินดารอฟ ~1.45 ล้าน, กุเกช ~1.05 ล้าน",
+        "en": "$2.5 million ($200,000 per game won) · Sindarov ~$1.45M, Gukesh ~$1.05M"
+      },
+      "result": {
+        "th": "🏆 ซินดารอฟ (อุซเบกิสถาน) ชนะ 7½–5½ · ชนะ 3 แพ้ 1 เสมอ 9 จบที่เกม 13",
+        "en": "🏆 Sindarov (Uzbekistan) won 7½–5½ · 3 wins, 1 loss, 9 draws, decided in game 13"
+      },
+      "src": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship"
+    },
+    {
+      "id": "olympiad2026",
+      "stars": 1,
+      "flag": "🇺🇿",
+      "name": {
+        "th": "เชส โอลิมเปียด ครั้งที่ 46",
+        "en": "46th Chess Olympiad"
+      },
+      "short": {
+        "th": "เชส โอลิมเปียด",
+        "en": "Chess Olympiad"
+      },
+      "place": {
+        "th": "ซามาร์คันด์ อุซเบกิสถาน",
+        "en": "Samarkand, Uzbekistan"
+      },
+      "start": "2026-09-16",
+      "end": "2026-09-27",
+      "format": [
+        {
+          "th": "แข่งทีมชาติ สวิส 11 รอบ รุ่นทั่วไป + รุ่นหญิง",
+          "en": "National teams, 11-round Swiss, Open + Women's"
+        },
+        {
+          "th": "รอบแรก IM ไทยชนะมือ 2 ของทีมอินเดีย",
+          "en": "Round 1: a Thai IM beat India's number 2"
+        }
+      ],
+      "prize": {
+        "th": "เหรียญรางวัล",
+        "en": "Medals"
+      },
+      "result": {
+        "th": "ทั่วไป: 🥇 อุซเบกิสถาน · 🥈 อินเดีย · 🥉 เยอรมนี\nหญิง: 🥇 จีน · 🥈 คาซัคสถาน · 🥉 อินเดีย",
+        "en": "Open: 🥇 Uzbekistan · 🥈 India · 🥉 Germany\nWomen: 🥇 China · 🥈 Kazakhstan · 🥉 India"
+      },
+      "src": "https://www.chess.com/news/view/uzbekistan-china-win-2026-samarkand-chess-olympiad",
+      "goals": [
+        {
+          "r": 2500,
+          "n": 11,
+          "need": 8,
+          "th": "เหรียญทองรายกระดาน (ประมาณ)",
+          "en": "Board gold (approx.)",
+          "win": true
+        }
+      ]
+    },
+    {
+      "id": "cand2026",
+      "prize": {
+        "th": "ขั้นต่ำ 700,000 ยูโร (รุ่นหญิงอีก 300,000)",
+        "en": "At least €700,000 (plus €300,000 for the Women’s)"
+      },
+      "stars": 2,
+      "goals": [
+        {
+          "r": 2750,
+          "n": 14,
+          "need": 9,
+          "th": "ได้สิทธิ์ท้าชิง",
+          "en": "Win it",
+          "win": true
+        },
+        {
+          "r": 2750,
+          "n": 14,
+          "th": "ชนะสักกระดาน (14 เกม)",
+          "en": "Win one game (14 games)"
+        }
+      ],
+      "bar": [
+        {
+          "r": 2750,
+          "th": "ระดับผู้เข้าแข่งโดยประมาณ",
+          "en": "Field, approx."
+        }
+      ],
+      "flag": "🇨🇾",
+      "name": {
+        "th": "Candidates 2026 (คัดผู้ท้าชิงแชมป์โลก)",
+        "en": "Candidates Tournament 2026"
+      },
+      "short": {
+        "th": "Candidates",
+        "en": "Candidates"
+      },
+      "place": {
+        "th": "เปเกีย ไซปรัส",
+        "en": "Pegeia, Cyprus"
+      },
+      "start": "2026-03-28",
+      "end": "2026-04-16",
+      "format": [
+        {
+          "th": "8 คน พบกันสองรอบ 14 เกม ผู้ชนะได้ท้าชิงแชมป์โลก",
+          "en": "8 players, double round robin, 14 games; the winner challenges the world champion"
+        }
+      ],
+      "result": {
+        "th": "🏆 ซินดารอฟ 10/14 แต้ม สถิติใหม่ของ Candidates ชนะก่อนจบ 1 รอบ · รุ่นหญิง: ไวศาลี",
+        "en": "🏆 Sindarov, 10/14, a Candidates record, with a round to spare · Women's: Vaishali"
+      },
+      "src": "https://en.wikipedia.org/wiki/Candidates_Tournament_2026"
+    },
+    {
+      "id": "rooky2701",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "The Rooky Monthly (FIDE Rated) ม.ค. 2027",
+        "en": "The Rooky Monthly FIDE Rated, Jan 2027"
+      },
+      "short": {
+        "th": "The Rooky Monthly",
+        "en": "The Rooky Monthly"
+      },
+      "place": {
+        "th": "ศูนย์การค้า Tree on 3 พระราม 3 (ใกล้ BRT เจริญราษฎร์) กรุงเทพฯ",
+        "en": "Tree on 3 Shopping Center, Rama 3 (near BRT Charoen Rat), Bangkok"
+      },
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "format": [
+        {
+          "th": "เวลายาว 9–10 ม.ค. · 60 นาที +30 วินาที · 5 รอบ · นับเรตติ้ง FIDE",
+          "en": "Standard 9–10 Jan · 60 min +30 s · 5 rounds · FIDE rated"
+        },
+        {
+          "th": "บลิตซ์ 10 ม.ค. · 5 นาที +3 วินาที · 7 รอบ",
+          "en": "Blitz 10 Jan · 5 min +3 s · 7 rounds"
+        },
+        {
+          "th": "ค่าสมัคร เวลายาว 900 บาท · บลิตซ์ 500 บาท · ทั้งสองรายการ 1,300 บาท (ที่นั่งจำกัด)",
+          "en": "Entry: standard 900 baht · blitz 500 · both 1,300 (limited places)"
+        }
+      ],
+      "prize": {
+        "th": "รางวัลตามประเภท: 3 อันดับแรก, ดีที่สุดต่ำกว่า 1700, ดีที่สุดผู้ไม่มีเรตติ้ง · พิเศษวันเด็ก 3 อันดับ U12 และ U9 · บลิตซ์ 4 อันดับแรก",
+        "en": "Prizes by group: top 3, best under 1700, best unrated · Children’s Day specials: top 3 under 12 and under 9 · Blitz: top 4"
+      },
+      "src": "https://thailandchess.com/tournament/the-rooky-monthly-tournament-january-2027-01-09",
+      "bar": [
+        {
+          "r": 1500,
+          "th": "ระดับคู่แข่งโดยประมาณ",
+          "en": "Field, approx."
+        }
+      ],
+      "goals": [
+        {
+          "r": 1500,
+          "n": 5,
+          "th": "แชมป์ (5 รอบ)",
+          "en": "Title (5 rounds)",
+          "need": 4.5,
+          "win": true
+        },
+        {
+          "r": 1500,
+          "n": 5,
+          "th": "ชนะสักกระดาน (5 รอบ)",
+          "en": "Win one game (5 rounds)"
+        }
+      ]
+    },
+    {
+      "id": "fatcat2701",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "Fat Cat Caturayuth FIDE Rated 1/2027",
+        "en": "Fat Cat Caturayuth FIDE Rated 1/2027"
+      },
+      "short": {
+        "th": "Fat Cat Caturayuth",
+        "en": "Fat Cat Caturayuth"
+      },
+      "place": {
+        "th": "Fat Cat Chess Academy",
+        "en": "Fat Cat Chess Academy"
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "format": [
+        {
+          "th": "หมากรุกเวลายาว 45 นาที +30 วินาที · นับเรตติ้ง FIDE · แข่งวันเดียว",
+          "en": "Standard, 45 min +30 s · FIDE rated · one day"
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "src": "https://chess-results.com/tnr1571860.aspx?lan=1",
+      "bar": [
+        {
+          "r": 1500,
+          "th": "ระดับคู่แข่งโดยประมาณ",
+          "en": "Field, approx."
+        }
+      ],
+      "goals": [
+        {
+          "r": 1500,
+          "n": 5,
+          "th": "แชมป์ (ประมาณ 5 รอบ)",
+          "en": "Title (about 5 rounds)",
+          "need": 4.5,
+          "win": true
+        },
+        {
+          "r": 1500,
+          "n": 5,
+          "th": "ชนะสักกระดาน (ประมาณ 5 รอบ)",
+          "en": "Win one game (about 5 rounds)"
+        }
+      ]
+    },
+    {
+      "id": "bcc2027",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "Bangkok Chess Club Open ครั้งที่ 24",
+        "en": "24th Bangkok Chess Club Open"
+      },
+      "short": {
+        "th": "Bangkok Chess Open",
+        "en": "Bangkok Chess Open"
+      },
+      "place": {
+        "th": "รอยัล ออคิด เชอราตัน กรุงเทพฯ (ช่วงสงกรานต์)",
+        "en": "Royal Orchid Sheraton, Bangkok (over Songkran)"
+      },
+      "start": "2027-04-10",
+      "end": "2027-04-18",
+      "format": [
+        {
+          "th": "รุ่น Masters (FIDE 1700 ขึ้นไป) และ Challenger (ต่ำกว่า 2000 หรือไม่มีเรตติ้ง) · สวิส 9 รอบ",
+          "en": "Masters (FIDE 1700+) and Challenger (under 2000 or unrated) · 9-round Swiss"
+        },
+        {
+          "th": "90 นาทีต่อ 40 ตา +30 นาที บวกตาละ 30 วินาที · นับเรตติ้ง FIDE ทำนอร์มได้",
+          "en": "90 min for 40 moves +30 min, +30 s a move · FIDE rated, norms possible"
+        },
+        {
+          "th": "มีรายการบลิตซ์ชิงแชมป์ด้วย",
+          "en": "Plus a Blitz Championship"
+        }
+      ],
+      "prize": {
+        "th": "Masters ที่ 1 ได้ 100,000 บาท (มีรางวัลถึงอันดับ 10) · Challenger ถึงอันดับ 5 · บลิตซ์ที่ 1 ได้ 20,000 บาท",
+        "en": "Masters: 100,000 baht for 1st (prizes to 10th) · Challenger: prizes to 5th · Blitz: 20,000 baht for 1st"
+      },
+      "players": {
+        "th": "ปี 2026 มีผู้เล่น 357 คน จาก 48 ประเทศ",
+        "en": "2026 had 357 players from 48 countries"
+      },
+      "goals": [
+        {
+          "r": 1600,
+          "n": 9,
+          "th": "แชมป์ Challenger (ประมาณ 8 จาก 9)",
+          "en": "Challenger title (about 8 of 9)",
+          "need": 8,
+          "win": true
+        },
+        {
+          "r": 2300,
+          "n": 9,
+          "th": "แชมป์ Masters (ประมาณ 7½ จาก 9)",
+          "en": "Masters title (about 7½ of 9)",
+          "need": 7.5,
+          "win": true
+        },
+        {
+          "r": 1600,
+          "n": 9,
+          "th": "ชนะสักกระดาน (Challenger)",
+          "en": "Win one game (Challenger)"
+        }
+      ],
+      "bar": [
+        {
+          "r": 1600,
+          "th": "Challenger โดยประมาณ",
+          "en": "Challenger, approx."
+        },
+        {
+          "r": 2300,
+          "th": "Masters โดยประมาณ",
+          "en": "Masters, approx."
+        }
+      ],
+      "src": "https://bangkokchess.com/24th-bangkok-chess-club-open-2027/24th-bcc-open-tournament-regulations/"
+    },
+    {
+      "id": "suphan2612",
+      "stars": 1,
+      "flag": "🇹🇭",
+      "name": {
+        "th": "Chess CAD สุพรรณบุรี โอเพ่น 2026",
+        "en": "Chess CAD Suphan Buri Open 2026"
+      },
+      "short": {
+        "th": "สุพรรณบุรี โอเพ่น",
+        "en": "Suphan Buri Open"
+      },
+      "place": {
+        "th": "ห้องประชุม Sport Hotel สุพรรณบุรี",
+        "en": "Sport Hotel meeting room, Suphan Buri"
+      },
+      "start": "2026-12-23",
+      "end": "2026-12-27",
+      "format": [
+        {
+          "th": "สวิส 9 รอบ · 90 นาที +30 วินาที · นับเรตติ้ง FIDE · รุ่นทั่วไป",
+          "en": "9-round Swiss · 90 min +30 s · FIDE rated · open"
+        },
+        {
+          "th": "ค่าสมัคร 2,500 บาท · ผู้พิการ 1,250 · ผู้มีตำแหน่ง GM–WCM เข้าฟรี",
+          "en": "Entry 2,500 baht · players with disabilities 1,250 · titled players (GM to WCM) free"
+        }
+      ],
+      "prize": {
+        "th": "รวม 60,500 บาท",
+        "en": "60,500 baht in all"
+      },
+      "src": "https://thailandchess.com/tournament/chess-cad-suphan-buri-open-2026-12-23"
+    },
+    {
+      "id": "capy2612",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "CapyChess: Battle of the Santas 2026",
+        "en": "CapyChess: Battle of the Santas 2026"
+      },
+      "short": {
+        "th": "Battle of the Santas",
+        "en": "Battle of the Santas"
+      },
+      "place": {
+        "th": "CapyChess ชั้น 3 ซีคอนสแควร์ ศรีนครินทร์ (ฝั่งโลตัส) กรุงเทพฯ",
+        "en": "CapyChess, 3rd floor, Seacon Square Srinakarin (Lotus side), Bangkok"
+      },
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "format": [
+        {
+          "th": "รับทุกระดับ · ค่าสมัคร 500 บาท",
+          "en": "Open to all ratings · entry 500 baht"
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "src": "https://thailandchess.com/chess-bangkok"
+    },
+    {
+      "id": "redknight2701",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "Red Knight FIDE Rated Rapid ม.ค. 2027",
+        "en": "Red Knight FIDE Rated Rapid, Jan 2027"
+      },
+      "short": {
+        "th": "Red Knight Rapid",
+        "en": "Red Knight Rapid"
+      },
+      "place": {
+        "th": "Red Knight Chess Club กรุงเทพฯ",
+        "en": "Red Knight Chess Club, Bangkok"
+      },
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "format": [
+        {
+          "th": "แรพิด 15 นาที +5 วินาที · นับเรตติ้ง FIDE",
+          "en": "Rapid, 15 min +5 s · FIDE rated"
+        },
+        {
+          "th": "วันเดียวกันมีบลิตซ์นับเรตติ้ง FIDE อีกรายการ",
+          "en": "A FIDE-rated blitz event on the same day"
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "src": "https://www.mytourneys.com/tournaments/t/red-knight-chess-club-fide-rated-rapid-tourn-2f9b28"
+    },
+    {
+      "id": "kings2702",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "4th King’s Bangkok Chess Championship 2027",
+        "en": "4th King’s Bangkok Chess Championship 2027"
+      },
+      "short": {
+        "th": "King’s Bangkok (เยาวชน)",
+        "en": "King’s Bangkok (juniors)"
+      },
+      "place": {
+        "th": "โรงเรียน King’s College International School กรุงเทพฯ",
+        "en": "King’s College International School, Bangkok"
+      },
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "format": [
+        {
+          "th": "รุ่นอายุ U7–U18 + รุ่น FIDE Rated (เกิดปี 2009 ขึ้นไป) · สวิส 6 รอบ",
+          "en": "Age groups U7–U18 + a FIDE Rated section (born 2009 or later) · 6-round Swiss"
+        },
+        {
+          "th": "15 นาที (U12 ขึ้นไป +5 วินาที)",
+          "en": "15 min (+5 s from U12 up)"
+        },
+        {
+          "th": "ค่าสมัคร 1,100 บาทถึง 29 ธ.ค. · 1,300 ถึง 22 ม.ค. · 1,500 ถึง 31 ม.ค. (ปิดเมื่อครบ 250 คน)",
+          "en": "Entry 1,100 baht until 29 Dec · 1,300 until 22 Jan · 1,500 until 31 Jan (closes at 250 players)"
+        }
+      ],
+      "prize": {
+        "th": "ถ้วย 3 อันดับแรก เหรียญอันดับ 4–5 ทุกรุ่น · เหรียญที่ระลึกทุกคน · ถ้วยโรงเรียน 3 อันดับ",
+        "en": "Trophies for the top 3 and medals for 4th–5th in each group · a medal for every finisher · top 3 school trophies"
+      },
+      "src": "https://redknightchess.com/kings/"
+    },
+    {
+      "id": "jca2703",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "JCA Standard FIDE Rated 2027",
+        "en": "JCA Standard FIDE Rated 2027"
+      },
+      "short": {
+        "th": "JCA Standard",
+        "en": "JCA Standard"
+      },
+      "place": {
+        "th": "กรุงเทพฯ",
+        "en": "Bangkok"
+      },
+      "start": "2027-03-27",
+      "end": "2027-03-28",
+      "format": [
+        {
+          "th": "หมากรุกเวลายาว นับเรตติ้ง FIDE · โดย JCA Chess School",
+          "en": "Standard, FIDE rated · run by JCA Chess School"
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "src": "https://thailandchess.com/tournament/jca-standard-fide-rated-chess-tournament-2027-03-27"
+    },
+    {
+      "id": "rookyopen2710",
+      "flag": "🇹🇭",
+      "name": {
+        "th": "4th The Rooky International Open 2027",
+        "en": "4th The Rooky International Open 2027"
+      },
+      "short": {
+        "th": "The Rooky International Open",
+        "en": "The Rooky International Open"
+      },
+      "place": {
+        "th": "กรุงเทพฯ",
+        "en": "Bangkok"
+      },
+      "start": "2027-10-20",
+      "end": "2027-10-24",
+      "format": [
+        {
+          "th": "รุ่นทั่วไป นับเรตติ้ง FIDE · โดย The Rooky",
+          "en": "Open, FIDE rated · run by The Rooky"
+        }
+      ],
+      "prize": {
+        "th": "ยังไม่ประกาศ",
+        "en": "Not announced"
+      },
+      "src": "https://www.mytourneys.com/tournaments/t/4th-the-rooky-international-open-2027-b63876"
+    }
+  ]
+}
