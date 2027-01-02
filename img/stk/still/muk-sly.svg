@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 14 216 216" class="m-tilt"><g class="body">
+            <path d="M92 250c2-50 26-78 68-78s66 28 68 78z" fill="#C0644A" stroke="#2F2620" stroke-width="3"/>
+            <rect x="148" y="146" width="24" height="30" rx="6" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+            <path d="M146 174l14 12 14-12" fill="none" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/>
+            <g class="head">
+              <circle cx="116" cy="118" r="9" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+              <circle cx="204" cy="118" r="9" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+              <circle cx="160" cy="114" r="45" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+              <path d="M113 110c0-38 22-56 47-56s47 18 47 56c-14-5-28-15-37-28-12 16-35 28-57 28z" fill="#7A4A2A" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/>
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              
+              <g data-part="e-sly"><path d="M139 119a5.5 5.5 0 0 0 11 0zM171 119a5.5 5.5 0 0 0 11 0z" fill="#2F2620"/><path d="M136 118h17M168 118h17" stroke="#2F2620" stroke-width="4" stroke-linecap="round"/><path d="M134 108l16 4M170 105q9-7 17-2" fill="none" stroke="#2F2620" stroke-width="3.5" stroke-linecap="round"/></g><g data-part="m-smirk" fill="none" stroke="#2F2620" stroke-width="3.5" stroke-linecap="round"><path d="M150 143q12 3 21-7"/><path d="M172 133l2 4"/></g>
+              
+            </g>
+            
+            <g data-part="a-chin"><path d="M104 196q-12 36 22 44h32M214 196q6 34-12 38l-30-70" fill="none" stroke="#2F2620" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 196q-12 36 22 44h32M214 196q6 34-12 38l-30-70" fill="none" stroke="#C0644A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><circle cx="171" cy="161" r="12" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/></g>
+            
+            
+          </g></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 14 216 216" class="m-swoon"><g class="body">
+            <path d="M92 250c2-50 26-78 68-78s66 28 68 78z" fill="#C0644A" stroke="#2F2620" stroke-width="3"/>
+            <rect x="148" y="146" width="24" height="30" rx="6" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+            <path d="M146 174l14 12 14-12" fill="none" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/>
+            <g class="head">
+              <circle cx="116" cy="118" r="9" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+              <circle cx="204" cy="118" r="9" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+              <circle cx="160" cy="114" r="45" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/>
+              <path d="M113 110c0-38 22-56 47-56s47 18 47 56c-14-5-28-15-37-28-12 16-35 28-57 28z" fill="#7A4A2A" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/>
+              <g data-part="cheeks"><ellipse cx="130" cy="136" rx="8" ry="5" fill="#E5574A" opacity=".45"/><ellipse cx="190" cy="136" rx="8" ry="5" fill="#E5574A" opacity=".45"/></g>
+              
+              
+              
+              
+              
+              
+              
+              
+              <path data-part="m-big" d="M144 135q16 24 32 0z" fill="#8E2A22" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/>
+              
+              
+              
+              <g data-part="e-heart" fill="#E5574A" stroke="#2F2620" stroke-width="2.2" stroke-linejoin="round"><path d="M144 128l-9-9a5 5 0 0 1 9-6a5 5 0 0 1 9 6z"/><path d="M176 128l-9-9a5 5 0 0 1 9-6a5 5 0 0 1 9 6z"/></g><g data-part="hearts" fill="#F4829B" stroke="#2F2620" stroke-width="2" stroke-linejoin="round"><path class="ht" d="M92 92l-8-8a4.5 4.5 0 0 1 8-5a4.5 4.5 0 0 1 8 5z"/><path class="ht h2" d="M228 80l-7-7a4 4 0 0 1 7-4.5a4 4 0 0 1 7 4.5z"/></g>
+              
+            </g>
+            
+            
+            
+            <g data-part="a-cheeks"><path d="M106 194Q90 236 104 236Q112 190 120 146M214 194Q230 236 216 236Q208 190 200 146" fill="none" stroke="#2F2620" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M106 194Q90 236 104 236Q112 190 120 146M214 194Q230 236 216 236Q208 190 200 146" fill="none" stroke="#C0644A" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><circle cx="121" cy="136" r="12" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/><circle cx="199" cy="136" r="12" fill="#F2C9A5" stroke="#2F2620" stroke-width="3"/></g>
+          </g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 14 216 216" class="m-tap"><g class="body"><path d="M96 250c2-44 24-68 64-68s62 24 64 68z" fill="#B5AEA2" stroke="#2F2620" stroke-width="3"/><path d="M100 236h120" stroke="#2F2620" stroke-width="2.5"/><path d="M110 214l20 4 6 12M196 200l-10 14" fill="none" stroke="#7D776D" stroke-width="2.5" stroke-linecap="round"/><path d="M178 226q10-6 20 0q-4 8-20 0z" fill="#8AA06A" stroke="#2F2620" stroke-width="2"/><g class="head"><path d="M126 74l4-34 20 26zM194 74l-4-34-20 26z" fill="#B5AEA2" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/><path d="M116 120c0-36 18-58 44-58s44 22 44 58c0 22-4 36-10 48q-34 14-68 0c-6-12-10-26-10-48z" fill="#B5AEA2" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/><path d="M150 62q-4-20 10-26q14 6 10 26q-6 16-10 22q-4-6-10-22z" fill="#8C857A" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/><ellipse cx="160" cy="152" rx="26" ry="14" fill="#C9C3B8" stroke="#2F2620" stroke-width="3"/><ellipse cx="150" cy="152" rx="3" ry="4" fill="#2F2620"/><ellipse cx="170" cy="152" rx="3" ry="4" fill="#2F2620"/><path d="M126 92l10 10-4 10M194 132l-8 6" fill="none" stroke="#7D776D" stroke-width="2.5" stroke-linecap="round"/><path d="M118 104q8-10 18-6q-6 10-18 6z" fill="#8AA06A" stroke="#2F2620" stroke-width="2"/><g transform="translate(0 -8)">
+              
+              <g data-part="e-side" class="blink"><circle cx="149" cy="121" r="5" fill="#2F2620"/><circle cx="181" cy="121" r="5" fill="#2F2620"/></g>
+              
+              
+              
+              
+              <path data-part="m-smile" d="M149 139q11 9 22 0" fill="none" stroke="#2F2620" stroke-width="3.5" stroke-linecap="round"/>
+              
+              
+              
+              
+              
+              
+              </g></g><g data-part="a-desk"><path d="M104 196q-12 36 22 44h32M216 196q12 36-22 44h-32" fill="none" stroke="#2F2620" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M104 196q-12 36 22 44h32M216 196q12 36-22 44h-32" fill="none" stroke="#B5AEA2" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/></g>
+            
+            
+            
+          </g></svg>
