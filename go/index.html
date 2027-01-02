@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#E07A3E">
+<title>Chess Game TH</title>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<!--
+  Our own door to the shops. Product tips in the game link here (go/?to=<the product link, base64url>) instead of
+  straight to the marketplace, so the game never shows where a product comes from. This page sends the player on
+  at once. The product link is passed through unchanged (an affiliate link must not be altered).
+  Only shops on the list below are allowed, so nobody can use this page to send people to some other site.
+  To add a marketplace later, add its domain to SHOPS.
+-->
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { display: grid; place-items: center; background: #FFF6E9; color: #3A2A1E; font: 600 17px/1.5 "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+  .box { padding: 24px; }
+  .logo { width: 64px; height: 64px; }
+  .dots i { display: inline-block; width: 8px; height: 8px; margin: 0 3px; border-radius: 50%; background: #E07A3E; animation: b 1s ease-in-out infinite; }
+  .dots i:nth-child(2) { animation-delay: .15s; } .dots i:nth-child(3) { animation-delay: .3s; }
+  @keyframes b { 50% { transform: translateY(-6px); opacity: .5; } }
+  a.go { display: inline-block; margin-top: 14px; padding: 10px 22px; border-radius: 999px; background: #D9441F; color: #fff; text-decoration: none; font-weight: 800; visibility: hidden; }
+  a.go.on { visibility: visible; }
+  @media (prefers-reduced-motion: reduce) { .dots i { animation: none; } }
+</style>
+</head>
+<body>
+<div class="box">
+  <img class="logo" src="../img/logo.svg" alt="">
+  <p id="msg">กำลังพาไปที่สินค้า</p>
+  <p class="dots" aria-hidden="true"><i></i><i></i><i></i></p>
+  <a class="go" id="go" href="../" rel="sponsored noreferrer">ไปที่สินค้า</a>
+</div>
+<script>
+(function () {
+  var SHOPS = ["shopee.co.th", "shope.ee", "lazada.co.th", "asiabooks.com"];
+  var home = new URL("../", location.href).href, to = "";
+  try {
+    var b = (new URLSearchParams(location.search).get("to") || "").replace(/-/g, "+").replace(/_/g, "/");
+    var u = new URL(decodeURIComponent(escape(atob(b + "===".slice((b.length + 3) % 4)))));
+    var h = u.hostname.toLowerCase();
+    if (u.protocol === "https:" && SHOPS.some(function (d) { return h === d || h.slice(-d.length - 1) === "." + d; })) to = u.href;
+  } catch (e) {}
+  var a = document.getElementById("go");
+  if (!to) { document.getElementById("msg").textContent = "ไม่พบสินค้านี้แล้ว"; a.textContent = "กลับไปเล่นหมากรุก"; document.querySelector(".dots").hidden = true; a.href = home; a.className += " on"; return; }
+  a.href = to;
+  // if the shop is slow to open (or the browser stops the jump), a tap on the button gets there
+  setTimeout(function () { a.className += " on"; }, 1500);
+  location.replace(to);
+})();
+</script>
+</body>
+</html>

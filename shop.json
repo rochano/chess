@@ -1,0 +1,124 @@
+{
+ "note": "แก้ url เป็นลิงก์ affiliate ของคุณ แล้วตั้ง affiliate เป็น true",
+ "items": [
+  {
+   "id": "stress-ball",
+   "moods": [
+    "tense",
+    "lost"
+   ],
+   "icon": "🧸",
+   "title": "ของเล่นบีบคลายเครียด",
+   "note": "บีบแทนการทุบโต๊ะ ราคาไม่ถึงร้อย",
+   "url": "https://s.shopee.co.th/7AeZxI8TxC",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-7rdx5-mdodkdc71lre29|https://down-th.img.susercontent.com/file/sg-11134201-7rd4z-lwzetaa5x4ee29|https://down-th.img.susercontent.com/file/sg-11134201-7rbml-lqlew9332ag610|https://down-th.img.susercontent.com/file/sg-11134201-7rbma-lqlew9aarqneae|https://down-th.img.susercontent.com/file/sg-11134201-7rbmu-lqlew9fkk12850"
+  },
+  {
+   "id": "chamomile",
+   "moods": [
+    "tense",
+    "lost"
+   ],
+   "icon": "🍵",
+   "title": "ชาคาโมมายล์ พรีเมียม",
+   "note": "จิบอุ่นๆ ใจเย็นลง ก่อนตาต่อไป",
+   "url": "https://s.shopee.co.th/4qGfIpah27",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134253-822xi-mibaw9vjj56qde|https://down-th.img.susercontent.com/file/th-11134207-7r98q-ly10c06gxuwg90|https://down-th.img.susercontent.com/file/th-11134207-7r992-lx2bpzomvf0v65|https://down-th.img.susercontent.com/file/th-11134207-7r98r-lx2bpzpreuuo5d|https://down-th.img.susercontent.com/file/th-11134207-7r98y-lx2bpzprc1psec"
+  },
+  {
+   "id": "lavender",
+   "moods": [
+    "tense"
+   ],
+   "icon": "🌿",
+   "title": "น้ำมันหอมระเหยอโรม่า",
+   "note": "หยดใส่เครื่องพ่นไอน้ำ กลิ่นหอมช่วยให้ใจเย็น",
+   "url": "https://s.shopee.co.th/20wTo3YGiI",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134253-8261i-mlr93nguxbt1d7|https://down-th.img.susercontent.com/file/th-11134207-7rasb-ma88oyznmgx6d0|https://down-th.img.susercontent.com/file/68f66eac8a4fdd9b79163543252f1f78|https://down-th.img.susercontent.com/file/f75a330c00b91c6d974299d137320837|https://down-th.img.susercontent.com/file/23f93924a2dc25aa9fb1750144b1aa38"
+  },
+  {
+   "id": "neck-pillow",
+   "moods": [
+    "tense"
+   ],
+   "icon": "💆",
+   "title": "เครื่องนวดคอไฟฟ้า ไร้สาย",
+   "note": "นั่งก้มดูกระดานนานๆ คอเมื่อยแน่",
+   "url": "https://s.shopee.co.th/4fxF6WbKN4",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7r98p-lr2oxosmbwxaba|https://down-th.img.susercontent.com/file/th-11134207-7r992-lpg3ov4t4l7t77|https://down-th.img.susercontent.com/file/th-11134207-7r98p-lr2oxosm7p7yc3|https://down-th.img.susercontent.com/file/th-11134207-7r98o-lr2oxosmaicu97|https://down-th.img.susercontent.com/file/th-11134207-7r98r-lr2oxosm3him49"
+  },
+  {
+   "id": "dark-choc",
+   "moods": [
+    "lost"
+   ],
+   "icon": "🍫",
+   "title": "ดาร์กช็อกโกแลตแท้ ไม่มีน้ำตาล",
+   "note": "ของปลอบใจหลังแพ้ แบบไม่ต้องกลัวอ้วน",
+   "url": "https://s.shopee.co.th/2BFu0MXdNL",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134249-8259n-mt7c5irrvfnqc9|https://down-th.img.susercontent.com/file/cn-11134207-820l4-mua90dzk5xc772|https://down-th.img.susercontent.com/file/cn-11134207-7ras8-mapgh38omz70c8|https://down-th.img.susercontent.com/file/cn-11134207-7ras8-mapgh38oodtp4f|https://down-th.img.susercontent.com/file/cn-11134207-7ras8-mapghbu23nho9d"
+  },
+  {
+   "id": "wood-chess",
+   "moods": [
+    "won",
+    "learn"
+   ],
+   "icon": "♟️",
+   "title": "กระดานหมากรุกไม้ พับได้",
+   "note": "ชนะในจอแล้ว ลองชนะบนโต๊ะจริง",
+   "url": "https://s.shopee.co.th/9V2UkAoR0i",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134253-825zy-mkb9qj2ltamcb5|https://down-th.img.susercontent.com/file/th-11134207-7rasm-m2uo00bo5ff071|https://down-th.img.susercontent.com/file/th-11134207-7rasa-m2unfeodgo2q0d|https://down-th.img.susercontent.com/file/th-11134207-7rasg-m2unfenvqy8ya5|https://down-th.img.susercontent.com/file/th-11134207-7ras9-m2unfenup0wyae",
+   "notes": {
+    "learn": "ฝึกบนกระดานจริง เห็นภาพทั้งกระดานชัดกว่าในจอ"
+   }
+  },
+  {
+   "id": "magnet-chess",
+   "moods": [
+    "won"
+   ],
+   "icon": "🧲",
+   "title": "หมากรุกสากลแม่เหล็ก",
+   "note": "พกไปท้าเพื่อนได้ทุกที่ ตัวหมากไม่หล่น",
+   "url": "https://s.shopee.co.th/9Kj4Xrp4Lh",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/0798c4a5d0254a3b506e72f360a0c560|https://down-th.img.susercontent.com/file/th-11134207-7r98p-lwxzwm9ztar452|https://down-th.img.susercontent.com/file/th-11134207-81ztq-mnfnddpa6jup63|https://down-th.img.susercontent.com/file/20f6bd33eaf8eed04ac399485cb0db94|https://down-th.img.susercontent.com/file/3f10985dec404c98ca55dd060968ecb0"
+  },
+  {
+   "id": "chess-book",
+   "moods": [
+    "learn",
+    "lost"
+   ],
+   "icon": "📘",
+   "title": "หนังสือ ก้าวแรกสู่หมากรุกสากล",
+   "note": "เรียนต่อจากบทฝึกในเกม ภาษาไทย",
+   "url": "https://s.shopee.co.th/9pfL8mnAKo",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-7rdxc-lyu6p2tvn97e80|https://down-th.img.susercontent.com/file/2a08be8e9ef4ab086f7352b7baa03922|https://down-th.img.susercontent.com/file/f0f9cb6fec5bc33fbfbbf0c034f1c502|https://down-th.img.susercontent.com/file/a8b69d94f045739ab02902b0ec30e013|https://down-th.img.susercontent.com/file/66170ec051af23bebdf3e34a8843b714"
+  },
+  {
+   "id": "chess-clock",
+   "moods": [
+    "won",
+    "learn"
+   ],
+   "icon": "⏱️",
+   "title": "นาฬิกาหมากรุกดิจิทัล",
+   "note": "เล่นกับเพื่อนแบบจับเวลาเหมือนในเกม",
+   "url": "https://s.shopee.co.th/9fLuwTnnfn",
+   "affiliate": true,
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-82580-mt8wvz32xjplb1|https://down-th.img.susercontent.com/file/sg-11134201-8258r-mt8ww01r7k021e|https://down-th.img.susercontent.com/file/sg-11134201-825a5-mt8ww17dd2px9b|https://down-th.img.susercontent.com/file/sg-11134201-825bd-mt8ww216bxfl6e|https://down-th.img.susercontent.com/file/sg-11134201-825ac-mt8ww3gpb0g2c4",
+   "notes": {
+    "learn": "ฝึกจับเวลากับเพื่อน ให้คิดเร็วขึ้น"
+   }
+  }
+ ]
+}

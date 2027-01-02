@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 14 216 216" class="m-shake"><g class="body"><path d="M92 250c2-50 26-78 68-78s66 28 68 78z" fill="#FBF7EE" stroke="#2F2620" stroke-width="3"/><rect x="148" y="146" width="24" height="30" rx="6" fill="#E9C3A0" stroke="#2F2620" stroke-width="3"/><path d="M112 186q20-14 40 4l-22 60h-30q-2-40 12-64z" fill="#C0644A" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/><path d="M114 200l30 0M108 220l30 0M104 240l30 0M124 190l-12 58M140 194l-14 56" stroke="#3D5A80" stroke-width="4" opacity=".8"/><g class="head"><circle cx="116" cy="118" r="9" fill="#E9C3A0" stroke="#2F2620" stroke-width="3"/><circle cx="204" cy="118" r="9" fill="#E9C3A0" stroke="#2F2620" stroke-width="3"/><circle cx="160" cy="114" r="45" fill="#E9C3A0" stroke="#2F2620" stroke-width="3"/><path d="M113 114C106 62 138 50 164 52C194 54 214 70 207 114C203 98 196 90 186 87C172 82 154 84 142 87C128 91 118 100 113 114z" fill="#E4E6EC" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/><path d="M128 78q22-14 52-8M124 92q30-16 66-8" fill="none" stroke="#B9BDC8" stroke-width="2.5" stroke-linecap="round"/><path d="M121 128Q124 166 160 170Q196 166 199 128Q192 150 160 152Q128 150 121 128z" fill="#E4E6EC" stroke="#2F2620" stroke-width="3" stroke-linejoin="round"/><g transform="translate(0 2)">
+              
+              
+              
+              
+              <g data-part="e-wide"><circle cx="144" cy="119" r="10" fill="#fff" stroke="#2F2620" stroke-width="3"/><circle cx="176" cy="119" r="10" fill="#fff" stroke="#2F2620" stroke-width="3"/><circle cx="144" cy="119" r="3.5" fill="#2F2620"/><circle cx="176" cy="119" r="3.5" fill="#2F2620"/><path d="M132 102l16-4M188 102l-16-4" stroke="#2F2620" stroke-width="3.5" stroke-linecap="round"/></g>
+              
+              
+              
+              
+              <ellipse data-part="m-o" cx="160" cy="143" rx="7" ry="9" fill="#8E2A22" stroke="#2F2620" stroke-width="3"/>
+              
+              
+              <path data-part="sweat" d="M208 92q8 12 0 16q-8-4 0-16z" fill="#7FB3E0" stroke="#2F2620" stroke-width="2"/>
+              </g><circle cx="144" cy="120" r="12" fill="none" stroke="#2F2620" stroke-width="3"/><circle cx="176" cy="120" r="12" fill="none" stroke="#2F2620" stroke-width="3"/><path d="M156 120h8M132 118l-14-4M188 118l14-4" stroke="#2F2620" stroke-width="3"/><path d="M140 136q10-8 20-2q10-6 20 2q-10 4-20 0q-10 4-20 0z" fill="#F4F1EA" stroke="#2F2620" stroke-width="2.5" stroke-linejoin="round"/></g>
+            
+            
+            <g data-part="a-cheeks"><path d="M106 194Q90 236 104 236Q112 190 120 146M214 194Q230 236 216 236Q208 190 200 146" fill="none" stroke="#2F2620" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M106 194Q90 236 104 236Q112 190 120 146M214 194Q230 236 216 236Q208 190 200 146" fill="none" stroke="#FBF7EE" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><circle cx="121" cy="136" r="12" fill="#E9C3A0" stroke="#2F2620" stroke-width="3"/><circle cx="199" cy="136" r="12" fill="#E9C3A0" stroke="#2F2620" stroke-width="3"/></g>
+          </g></svg>
